@@ -1,0 +1,30 @@
+output_path: ./outputs
+schedule: 0 8 * * *
+skill_file: ./skill.md
+seen_urls_file: ./seen_urls.txt
+models:
+  relevance_check: claude-haiku-4-5-20251001
+  full_analysis: claude-sonnet-4-6
+sources:
+- name: MIT Technology Review
+  url: https://www.technologyreview.com
+  rss: https://www.technologyreview.com/feed/
+- name: Rest of World
+  url: https://restofworld.org
+  rss: https://restofworld.org/feed/latest
+- name: New York Times - Tech
+  url: https://www.nytimes.com/rss
+  rss: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml
+- name: CNA
+  url: https://www.channelnewsasia.com/rss
+  rss: https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml
+- name: Straits Times
+  url: https://www.straitstimes.com
+  rss: https://www.straitstimes.com/news/tech/rss.xml
+- name: BBC News
+  url: https://www.bbc.com/news
+  rss: http://feeds.bbci.co.uk/news/rss.xml
+- name: CNN
+  url: https://www.cnn.com
+  rss: http://rss.cnn.com/rss/edition.rss
+mock_mode: false

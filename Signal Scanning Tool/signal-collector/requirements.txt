@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+apscheduler
+feedparser
+httpx
+beautifulsoup4
+anthropic
+pyyaml
+python-dotenv
+pydantic
